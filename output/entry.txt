@@ -1,0 +1,14 @@
+FORMULA: Studio photo of [PRODUCT: item, material, color,
+size cue], centered, [ANGLE: straight-on/45-degree/top-down],
+on [BACKGROUND: seamless matte color, soft contact shadow],
+[LIGHT: big softbox upper-left, white fill card right, no
+harsh speculars], [LENS: 85mm, f/8, focus on front label],
+[STYLE: true color, crisp edges, wide negative space],
+props [NONE/one scale prop]; no hands, text, or watermark;
+square crop.
+EXAMPLE: Studio photo of a matte sage ceramic mug, 350 ml,
+centered, 45-degree, on seamless warm ivory, soft contact
+shadow, big softbox upper-left, white fill card right, no
+harsh speculars, 85mm, f/8, focus on front rim, true color,
+crisp edges, wide negative space, props none; no hands,
+text, or watermark; square crop.
